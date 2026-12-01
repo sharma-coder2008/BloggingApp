@@ -1,0 +1,8 @@
+server:
+  port: 1084
+spring:
+  datasource: org.h2.Driver
+  url: JDBC:h2:mem:test;DB_CLOSE_DELAY=-1
+  jpa:
+    hibernate:
+      ddl-auto: create #in prod, use update, NOT create
